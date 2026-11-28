@@ -21,13 +21,25 @@ const fragances = [
         {name: "Musk", image: "Image/Musk.jpg"}, 
         {name: "Guaiac Wood", image: "Image/GuaiacWood.jpg"}
     ],
-  
     Similarlyscore: "90%-95%",
+    OriginalPrice: 234.99,
+    DupePrice: 24.49,
+    Size: "3.4 oz",
+    PriceChecked: "Nov 2026",
     Buylink: "https://www.jomashop.com/fragrance-world-mens-french-avenue-liquid-brun-edp-spray-3-4-oz-fragrances-6290360375694.html"
   }
 ];
 const container = document.getElementById("container");
 container.innerHTML = "";
+const priceHTML = (f) => {
+  if (!f.OriginalPrice || !f.DupePrice) return "";
+  const save = f.OriginalPrice - f.DupePrice;
+  const percent = Math.round((save / f.OriginalPrice) * 100);
+  return `
+    <div class="price-save">
+      Save $${save.toFixed(2)} <span>(${percent}% less)</span>
+    </div>`;
+};
 fragances.forEach(fragrance => {
   const createNotesHTML = (notesArray) => {
     return notesArray.map(note => `
