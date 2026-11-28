@@ -79,6 +79,10 @@ fragances.forEach(fragrance => {
           </div>
           <!-- Similarity Score -->
           <p class="small mt-3 mb-0">Similarity: <strong>${fragrance.Similarlyscore}</strong></p>
+          <!-- Savings -->
+          <div class="mt-3">
+            ${priceHTML(fragrance)}
+          </div>
           <!-- Buy Button -->
           <a href="${fragrance.Buylink}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm mt-3">Buy the dupe</a>
         </div>
