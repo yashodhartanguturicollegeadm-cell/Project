@@ -25,7 +25,7 @@ const fragances = [
     OriginalPrice: 234.99,
     DupePrice: 24.49,
     Size: "3.4 oz",
-    PriceChecked: "Nov 2026",
+    PriceChecked: "Nov 28th, 2026",
     Buylink: "https://www.jomashop.com/fragrance-world-mens-french-avenue-liquid-brun-edp-spray-3-4-oz-fragrances-6290360375694.html"
   }
 ];
@@ -37,7 +37,7 @@ const priceHTML = (f) => {
   const percent = Math.round((save / f.OriginalPrice) * 100);
   return `
     <div class="price-save">
-      Save $${save.toFixed(2)} <span>(${percent}% less)</span>
+      Saving $${save.toFixed(2)} <span>(${percent}% less)</span>
     </div>`;
 };
 fragances.forEach(fragrance => {
@@ -82,6 +82,7 @@ fragances.forEach(fragrance => {
           <!-- Savings -->
           <div class="mt-3">
             ${priceHTML(fragrance)}
+            <div class="price-date">Prices checked ${fragrance.PriceChecked} • ${fragrance.Size}</div>
           </div>
           <!-- Buy Button -->
           <a href="${fragrance.Buylink}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm mt-3">Buy the dupe</a>
