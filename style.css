@@ -43,3 +43,23 @@ p {
   box-shadow: 0 12px 30px rgba(212, 163, 115, .95);
   border-color: rgba(212, 163, 115, .6);
 }
+.price-save {
+  display: inline-block;
+  background: rgba(212, 163, 115, .12);
+  border: 1px solid var(--accent);
+  border-radius: 99px;
+  padding: .3rem .9rem;
+  margin-bottom: 1rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+.price-save span {
+  font-weight: 400;
+  font-size: .85rem;
+}
+.price-date {
+  font-size: .7rem;
+  color: #a8a8b3;
+  margin-top: -.5rem;
+  margin-bottom: .5rem;
+}
