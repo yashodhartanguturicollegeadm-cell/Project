@@ -53,10 +53,7 @@ p {
   color: var(--accent);
   font-weight: 700;
 }
-.price-save span {
-  font-weight: 400;
-  font-size: .85rem;
-}
+
 .price-date {
   font-size: .7rem;
   color: #a8a8b3;
