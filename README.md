@@ -1,6 +1,14 @@
 Title: Dupe fragrances website 
 Description: What this website is going to do is basically match some of your most popular fragrances with some dupes ones that are much cheaper and more affordable.
-Problem: Fragrances cost too much money these days, and for people that just want to smell good, they want cheaper alternatives. However, much research needs to be done in order to basically get a dupe that is close with the orignial.  
+
+Problem: Fragrances cost too much money these days, and for people that just want to smell good, they want cheaper alternatives. However, much research needs to be done in order to basically get a dupe that is close with the orignial. So my plan is to basically create a website that can lead people to good altneratives.
+
+How it works: How it works is that there is a card with the dupe. A section of the card tells which tells what main stream fragrances is the dupe of. It tells the notes, a similarity score, how much you are saving, and the date where the savings were last checked. A buyable link is posted at the bottom when the user decides to buy the dupe. To make sure that when the user is looking at the right dupe, there is 
+
+Tech stack: The languages are HTML, JavaScript, and CSS. The data is stored in code within JavaScript objects, and images in the Images folder. Everything is is being stored via GitHub.
+
+
+
 The project goal is basic to make a website where there are main and dupe fragances, and links where people can buy them.
 MVP scope: 
 Get data for which dupes go with each fragrance
