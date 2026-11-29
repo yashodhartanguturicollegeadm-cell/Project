@@ -7,7 +7,7 @@ How it works: How it works is that there is a card with the dupe. A section of t
 
 Tech stack: The languages are HTML, JavaScript, and CSS. The data is stored in code within JavaScript objects, and images in the Images folder. Everything is is being stored via GitHub.
 
-
+Instructions to clone repo: 1. Clone the repo o
 
 The project goal is basic to make a website where there are main and dupe fragances, and links where people can buy them.
 MVP scope: 
