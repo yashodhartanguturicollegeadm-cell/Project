@@ -27,7 +27,37 @@ const fragances = [
     Size: "3.4 oz",
     PriceChecked: "Nov 28th, 2026",
     Buylink: "https://www.jomashop.com/fragrance-world-mens-french-avenue-liquid-brun-edp-spray-3-4-oz-fragrances-6290360375694.html"
+  }, 
+  {
+    id: 2, 
+    Fragance:  "Creed Absolu Aventus EDP",
+    DupeFragance:  "Afnan Supremacy Collector's Edition EDP", 
+    brand: "Afnan",
+    DupeImage: "Image/LiquidBurn.jpg",
+    TopNotes: [
+        {name: "Pineapple", image: "Image/Cinnamon.jpg" },
+        {name: "Apple", image: "Image/OrangeBlossom.jpg"},
+        {name: "White Flowers", image: "Image/Cardamom.jpg"}, 
+        {name: "Bergamot", image: "Image/Bergamot.jpg"}
+              ],
+    MiddleNotes: [
+        {name: "Orange Blossom", image: "Image/OrangeBlossom.jpg"}, 
+        {name: "Birch", image: "Image/elemi.jpg"}, 
+        {name: "Amber", image: ""}
+    ], 
+    BaseNotes: [
+        {name: "Oak moss", image: "Image/Praline.jpg"}, 
+        {name: "Ambergris", image: "Image/Ambroxan.jpg"}, 
+        {name: "Musk", image: "Image/Musk.jpg"}
+    ],
+    Similarlyscore: "86%",
+    OriginalPrice: 460.74,
+    DupePrice: 54.99,
+    Size: "3.4 oz",
+    PriceChecked: "Nov 28th, 2026",
+    Buylink: "https://www.jomashop.com/afnan-mens-supremacy-collectors-edition-edp-spray-3-4-oz-fragrances-6290171075073.html"
   }
+  
 ];
 const container = document.getElementById("container");
 container.innerHTML = "";
