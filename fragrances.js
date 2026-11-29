@@ -62,22 +62,22 @@ const fragances = [
     Fragance:  "Jean Paul Gaultier Ultra Male.",
     DupeFragance:  "Afnan 9 PM Eau De Parfum", 
     brand: "Afnan",
-    DupeImage: "Image/Afnan.jpg",
+    DupeImage: "Image/9PM.jpg",
     TopNotes: [
         {name: "Cardamom", image: "Image/Cardamom.jpg" },
-        {name: "Nutmeg", image: "Image/Apple.jpg"}, 
-        {name: "Elemi", image: "Image/Bergamot.jpg"}
+        {name: "Nutmeg", image: "Image/Nutmeg.jpg"}, 
+        {name: "Elemi", image: "Image/elemi.jpg"}
               ],
     MiddleNotes: [
-        {name: "Pimento", image: "Image/OrangeBlossom.jpg"}, 
-        {name: "Leather", image: "Image/Birch.jpg"}, 
-        {name: "Lavender", image: "Image/Amber.jpg"}
+        {name: "Pimento", image: "Image/Pimento.jpg"}, 
+        {name: "Leather", image: "Image/Leather.jpg"}, 
+        {name: "Lavender", image: "Image/Lavender.jpg"}
     ], 
     BaseNotes: [
-        {name: "Vanilla", image: "Image/oakmoss.jpg"}, 
-        {name: "Patchouli", image: "Image/Ambergris.jpg"}, 
-        {name: "Labdanum", image: "Image/Musk.jpg"}, 
-        {name: "Rock rose", image: ""}
+        {name: "Vanilla", image: "Image/BourbonVanilla.jpg"}, 
+        {name: "Patchouli", image: "Image/Patchoil.jpg"}, 
+        {name: "Labdanum", image: "Image/Labdumun.jpg"}, 
+        {name: "Rock rose", image: "Image/Rockrose.jpg"}
     ],
     Similarlyscore: "95%",
     OriginalPrice: 99.98,
