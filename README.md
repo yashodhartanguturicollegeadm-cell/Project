@@ -19,5 +19,5 @@ Set up the environments that I will use to make the website basically. This incl
 Learn/ Review HTML, CSS, and JavaScript 
 Future plans: 
 Planning out the styling of the websites 
-Setting up a fancy, good user interface
+Setting up a fancy, good user interfac
 
