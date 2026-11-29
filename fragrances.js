@@ -31,7 +31,7 @@ const fragances = [
   {
     id: 2, 
     Fragance:  "Creed Absolu Aventus EDP",
-    DupeFragance:  "Afnan Supremacy Collector's Edition EDP", 
+    DupeFragance:  "Afnan Supremacy Collector's Edition", 
     brand: "Afnan",
     DupeImage: "Image/Afnan.jpg",
     TopNotes: [
@@ -56,7 +56,36 @@ const fragances = [
     Size: "3.4 oz",
     PriceChecked: "Nov 28th, 2026",
     Buylink: "https://www.jomashop.com/afnan-mens-supremacy-collectors-edition-edp-spray-3-4-oz-fragrances-6290171075073.html"
-  }
+  }, 
+   {
+    id: 3, 
+    Fragance:  "Jean Paul Gaultier Ultra Male.",
+    DupeFragance:  "Afnan 9 PM Eau De Parfum", 
+    brand: "Afnan",
+    DupeImage: "Image/Afnan.jpg",
+    TopNotes: [
+        {name: "Cardamom", image: "Image/Cardamom.jpg" },
+        {name: "Nutmeg", image: "Image/Apple.jpg"}, 
+        {name: "Elemi", image: "Image/Bergamot.jpg"}
+              ],
+    MiddleNotes: [
+        {name: "Pimento", image: "Image/OrangeBlossom.jpg"}, 
+        {name: "Leather", image: "Image/Birch.jpg"}, 
+        {name: "Lavender", image: "Image/Amber.jpg"}
+    ], 
+    BaseNotes: [
+        {name: "Vanilla", image: "Image/oakmoss.jpg"}, 
+        {name: "Patchouli", image: "Image/Ambergris.jpg"}, 
+        {name: "Labdanum", image: "Image/Musk.jpg"}, 
+        {name: "Rock rose", image: ""}
+    ],
+    Similarlyscore: "95%",
+    OriginalPrice: 99.98,
+    DupePrice: 37.99,
+    Size: "3.4 oz",
+    PriceChecked: "Nov 28th, 2026",
+    Buylink: "https://www.jomashop.com/afnan-unisex-9pm-elixir-extrait-de-parfum-spray-3-4-oz-fragrances-6290171075738.html"
+  } 
   
 ];
 const container = document.getElementById("container");
