@@ -33,7 +33,7 @@ const fragances = [
     Fragance:  "Creed Absolu Aventus EDP",
     DupeFragance:  "Afnan Supremacy Collector's Edition EDP", 
     brand: "Afnan",
-    DupeImage: "Image/LiquidBurn.jpg",
+    DupeImage: "Image/Afnan.jpg",
     TopNotes: [
         {name: "Pineapple", image: "Image/pineapple.jpg" },
         {name: "Apple", image: "Image/Apple.jpg"},
