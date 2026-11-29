@@ -35,7 +35,7 @@ const fragances = [
     brand: "Afnan",
     DupeImage: "Image/LiquidBurn.jpg",
     TopNotes: [
-        {name: "Pineapple", image: "Image/Cinnamon.jpg" },
+        {name: "Pineapple", image: "Image/pineapple.jpg" },
         {name: "Apple", image: "Image/Apple.jpg"},
         {name: "White Flowers", image: "Image/WhiteFlowers.jpg"}, 
         {name: "Bergamot", image: "Image/Bergamot.jpg"}
@@ -46,7 +46,7 @@ const fragances = [
         {name: "Amber", image: "Image/Amber.jpg"}
     ], 
     BaseNotes: [
-        {name: "Oak moss", image: "Image/Praline.jpg"}, 
+        {name: "Oak moss", image: "Image/oakmoss.jpg"}, 
         {name: "Ambergris", image: "Image/Ambergis.jpg"}, 
         {name: "Musk", image: "Image/Musk.jpg"}
     ],
