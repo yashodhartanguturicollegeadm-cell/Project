@@ -47,7 +47,7 @@ const fragances = [
     ], 
     BaseNotes: [
         {name: "Oak moss", image: "Image/oakmoss.jpg"}, 
-        {name: "Ambergris", image: "Image/Ambergis.jpg"}, 
+        {name: "Ambergris", image: "Image/Ambergris.jpg"}, 
         {name: "Musk", image: "Image/Musk.jpg"}
     ],
     Similarlyscore: "86%",
