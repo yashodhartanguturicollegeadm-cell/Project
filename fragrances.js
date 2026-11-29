@@ -36,18 +36,18 @@ const fragances = [
     DupeImage: "Image/LiquidBurn.jpg",
     TopNotes: [
         {name: "Pineapple", image: "Image/Cinnamon.jpg" },
-        {name: "Apple", image: "Image/OrangeBlossom.jpg"},
-        {name: "White Flowers", image: "Image/Cardamom.jpg"}, 
+        {name: "Apple", image: "Image/Apple.jpg"},
+        {name: "White Flowers", image: "Image/WhiteFlowers.jpg"}, 
         {name: "Bergamot", image: "Image/Bergamot.jpg"}
               ],
     MiddleNotes: [
         {name: "Orange Blossom", image: "Image/OrangeBlossom.jpg"}, 
-        {name: "Birch", image: "Image/elemi.jpg"}, 
-        {name: "Amber", image: ""}
+        {name: "Birch", image: "Image/Birch.jpg"}, 
+        {name: "Amber", image: "Image/Amber.jpg"}
     ], 
     BaseNotes: [
         {name: "Oak moss", image: "Image/Praline.jpg"}, 
-        {name: "Ambergris", image: "Image/Ambroxan.jpg"}, 
+        {name: "Ambergris", image: "Image/Ambergis.jpg"}, 
         {name: "Musk", image: "Image/Musk.jpg"}
     ],
     Similarlyscore: "86%",
