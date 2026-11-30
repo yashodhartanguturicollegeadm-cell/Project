@@ -34,11 +34,8 @@ The roadmap
 - [x] A hover animation +  circular note images
 - [x] A savings pill that calculates dollars and percent saved 
 - [x] A "prices checked" date and bottle size of the dupe under the pill
-- [x] Merged the styling work into `main` through pull requests
 
 ### Next steps
 - [ ] Add more fragrances 
 - [ ] Add a search box that filters by name, brand, or note
-- [ ] Highlight the notes shared between the original and the dupe
-- [ ] Add a compare view for two dupes side by side
-
+- [ ] Set up a good user interface
