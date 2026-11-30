@@ -22,44 +22,50 @@ h1 {
   text-align: center;
   margin-bottom: 1rem;
 }
-
+/* Set a font, made the text center, set a font famiy and made a color */
 h2 {
   font-size: 1.4rem;
   text-align: center;
   font-family: 'Playfair Display', serif;
   color: var(--accent);
 }
+/* Limiting the line length and centers the block */
 p {
   max-width: 700px;
   margin-left: auto;
   margin-right: auto;
   color: #c9c9d1;
 }
+/* A dark color fo the palette with a thin outline. The text starts with the left edge and animates when hovering it lifts and glows smoothly */
 .card {
   background: var(--card); 
   border: 1px solid var(--border);
   text-align: left; 
   transition: transform .4s, box-shadow .4s ease, border-color .4s ease; 
 }
+/* This is what happens wher the user hover over the card of the dupe. Translated 8 px up with a gold border color and small box shadow */
 .card:hover {
   transform: translateY(-8px); 
   box-shadow: 0 12px 30px rgba(212, 163, 115, .95);
   border-color: rgba(212, 163, 115, .6);
 }
+/* This is what is displayed on the savings pill*/
 .price-save {
-  display: inline-block;
-  background: rgba(212, 163, 115, .12);
-  border: 1px solid var(--accent);
-  border-radius: 99px;
-  padding: .3rem .9rem;
-  margin-bottom: 1rem;
-  color: var(--accent);
-  font-weight: 700;
+  display: inline-block; /* The text set to fit the text but still allows padding*/
+  background: rgba(212, 163, 115, .12); /* faint gold tint */
+  border: 1px solid var(--accent); /* gold outline */
+  border-radius: 99px; /* Rounded ends */
+  padding: .3rem .9rem; /* The space inside: top/bottom 1st one, left/right 2nd one */
+  margin-bottom: 1rem; /* gap below the pill */
+  color: var(--accent); /* gold text*/
+  font-weight: 700; /* Bold */
 }
+/* The less part of the pill. The lighter and smaller then the dollar amount */
 .price-save span {
   font-weight: 400;
   font-size: .85rem;
 }
+/* The small grey prices check thingy under the notes pill */
 .price-date {
   font-size: .7rem;
   color: #a8a8b3;
