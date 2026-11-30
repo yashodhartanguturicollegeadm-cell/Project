@@ -1,18 +1,21 @@
+/*Have a function here wher I can reuse the colors anywhere I want */
 :root {
   --bg: #0d0d12;
   --card: #1a1a22;
   --border: #2a2a35;
   --accent: #d4a373;
 }
+/*Page basics */
 body {
   background-color: #0d0d12 !important;
   color: #f1f1f1;
   font-family: 'Inter', sans-serif;
 }
+/* Styling of the card titles. Gave it a new font */
 .card-title {
   font-family: 'Playfair Display', serif;
 }
-
+/* The heading title, the color have been changed to gold, a new font family, made center with a margin */
 h1 {
   color: var(--accent);
   font-family: 'Playfair Display', serif;
