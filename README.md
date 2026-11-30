@@ -20,7 +20,7 @@ Learn/ Review HTML, CSS, and JavaScript
 Future plans: 
 Planning out the styling of the websites 
 Setting up a fancy, good user interface
-
+YT link: https://www.youtube.com/watch?v=FA03iXOSOOg
 The roadmap 
 ### MVP (Do)
 - [x] Gathered the dupe data
