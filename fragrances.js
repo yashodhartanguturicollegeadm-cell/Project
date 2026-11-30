@@ -1,10 +1,13 @@
+// Each object in the array is one fragance. Page builds on one card per object
 const fragances = [
   {
+    // each object has a id number to each fraganace a unqiure label. 
     id: 1, 
-    Fragance:  "Parfums De Marly Althair EDP",
-    DupeFragance:  "Liquid Brun", 
-    brand: "French Avenue",
-    DupeImage: "Image/LiquidBurn.jpg",
+    Fragance:  "Parfums De Marly Althair EDP", //Main fragance 
+    DupeFragance:  "Liquid Brun", //The cheaper dupe
+    brand: "French Avenue", //the brand where the dupe comes from
+    DupeImage: "Image/LiquidBurn.jpg", //The image 
+    //Each fragance has a top, middle, and base notes with their names and images
     TopNotes: [
         {name: "Cinnamon", image: "Image/Cinnamon.jpg" },
         {name: "Orange Blossom", image: "Image/OrangeBlossom.jpg"},
@@ -21,12 +24,12 @@ const fragances = [
         {name: "Musk", image: "Image/Musk.jpg"}, 
         {name: "Guaiac Wood", image: "Image/GuaiacWood.jpg"}
     ],
-    Similarlyscore: "90%-95%",
-    OriginalPrice: 234.99,
-    DupePrice: 24.49,
-    Size: "3.4 oz",
-    PriceChecked: "Nov 28th, 2026",
-    Buylink: "https://www.jomashop.com/fragrance-world-mens-french-avenue-liquid-brun-edp-spray-3-4-oz-fragrances-6290360375694.html"
+    Similarlyscore: "90%-95%", //How much is the dupe closer to the original
+    OriginalPrice: 234.99, //Price of the oringial
+    DupePrice: 24.49, //Price of the dupe
+    Size: "3.4 oz", //Size of the bottle
+    PriceChecked: "Nov 28th, 2026", //When the price was last check
+    Buylink: "https://www.jomashop.com/fragrance-world-mens-french-avenue-liquid-brun-edp-spray-3-4-oz-fragrances-6290360375694.html" //The dupe buy link
   }, 
   {
     id: 2, 
@@ -88,18 +91,26 @@ const fragances = [
   } 
   
 ];
+//Empty row trying to be found to set the cards
 const container = document.getElementById("container");
+//It clears anything in it so that cards are not duplicated 
 container.innerHTML = "";
+//The saving pill 
+//Finds how much is being saved when you buy the dupe compared to the original and then calulates the percentage set to 2 decimals
 const priceHTML = (f) => {
   if (!f.OriginalPrice || !f.DupePrice) return "";
   const save = f.OriginalPrice - f.DupePrice;
   const percent = Math.round((save / f.OriginalPrice) * 100);
+  //What this does is that it displays the amount of money  of how much you are saving and then the percentage
   return `
     <div class="price-save">
-      Saving $${save.toFixed(2)} <span>(${percent}% less)</span>
+      Saving $${save.toFixed(2)} <span>(${percent}% less)</span> 
     </div>`;
 };
+//This is building the cards for the fragance. Once for every fragance in the array above
 fragances.forEach(fragrance => {
+  //This helper turn a list of notes into littler circular pictures with labels. 
+  //The .map() builds one HTML block per note, and .join("") puts then in one string
   const createNotesHTML = (notesArray) => {
     return notesArray.map(note => `
      <div class = "note-icon-container d-flex flex-column align-items-center">
@@ -108,6 +119,8 @@ fragances.forEach(fragrance => {
      </div>
      `).join(""); 
   }; 
+  //Adds the fragance card to the page
+  // Each ${...} adds data into the template. Cold-md-4 makes 3 cards per row larger on larger screens.
   container.innerHTML += ` 
       <div class="col-md-4 mb-4">
         <div class="card shadow-sm h-100 bg-dark text-light p-3">
